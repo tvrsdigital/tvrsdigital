@@ -45,7 +45,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
 ## 🌟 Projeto em Destaque
 
 ### 🤖 Chatbot de Atendimento no Instagram / TS PickUps
-> **Descrição breve:** Robô de atendimento no Direct do Instagram para uma empresa de captadores artesanais de guitarra e baixo. Ele recomenda um entre nove produtos a partir de poucas perguntas e passa a conversa ao atendente quando o cliente pede. Todos os 28 caminhos de conversa foram aprovados em testes automáticos.
+> Robô de atendimento no Direct do Instagram para uma empresa de captadores artesanais de guitarra e baixo. Ele recomenda um entre nove produtos a partir de poucas perguntas e passa a conversa ao atendente quando o cliente pede. Todos os 28 caminhos de conversa foram aprovados em testes automáticos.
 - **Tecnologias:** Typebot, n8n, PostgreSQL, Docker, API do Instagram (Meta), Telegram, JavaScript.
 - 🔗 **Repositório:** [Acessar Projeto](https://github.com/tvrsdigital/ts-pickups-chatbot)
 
