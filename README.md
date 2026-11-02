@@ -40,15 +40,16 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
 - [Become an OCI Foundations Associate] - *Oracle University / Conclusão: 11/2026*
 - [Dispositivos de Rede e Configuração Inicial] - *Cisco Networking Academy / Conclusão: 11/2026*
 
+---
 
-<!-- ## 🌟 Projeto em Destaque
+## 🌟 Projeto em Destaque
 
-### 📚 Platforma de Catalogação de Mídias / Sistema de Gestão
-> **Descrição breve:** Aplicação em Java desenvolvida para gerenciar e catalogar livros, filmes e jogos com persistência de dados local.
-- **Tecnologias:** Java, SQL/SQLite, Orientação a Objetos.
-- 🔗 **Repositório:** [Acessar Projeto](https://github.com/seu-usuario/seu-repositorio) --> 
+### 🤖 Chatbot de Atendimento no Instagram / TS PickUps
+> **Descrição breve:** Robô de atendimento no Direct do Instagram para uma empresa de captadores artesanais de guitarra e baixo. Ele recomenda um entre nove produtos a partir de poucas perguntas e passa a conversa ao atendente quando o cliente pede. Todos os 28 caminhos de conversa foram aprovados em testes automáticos.
+- **Tecnologias:** Typebot, n8n, PostgreSQL, Docker, API do Instagram (Meta), Telegram, JavaScript.
+- 🔗 **Repositório:** [Acessar Projeto](https://github.com/tvrsdigital/ts-pickups-chatbot)
 
-
+---
 
 ## 🚧 Projetos em Andamento
 
