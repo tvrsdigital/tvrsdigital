@@ -53,8 +53,8 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
 
 ## 🚧 Projetos em Andamento
 
-### 📦 [Comic Book Tracker]
-> Sistema web e mobile para gerenciamento e organização de acervos pessoais de livros, filmes e jogos.
+### 📦 Projeto Inkshelf
+> Sistema local para gerenciamento e organização de acervos pessoais de quadrinhos e mangás
 
 - **Status atual:** 🔄 Modelagem do banco de dados e estrutura base da API concluídas.
 - **Tecnologias:** Java, Spring Boot, SQL / SQLite, Git.
@@ -63,7 +63,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
   - [x] Configuração da persistência de dados
   - [ ] Implementação dos endpoints de CRUD de mídias
   - [ ] Integração com API externa para busca de metadados
-<!-- - 🔗 **Acompanhe o desenvolvimento:** [Link para o repositório](https://github.com/seu-usuario/seu-repositorio) --> 
 
 ---
 
