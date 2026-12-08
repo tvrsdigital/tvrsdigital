@@ -9,7 +9,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
 
 ## 🧑🏼‍💻 Sobre Mim
 
-- 🌱 **Foco atual de estudos:** Java, Spring Boot, Estruturas de Dados avançadas e Modelagem SQL.
+- 🌱 **Foco atual de estudos:** Python, C#/.NET, React, Typescript, Estruturas de Dados avançadas e Modelagem SQL.
 - 🛠️ **Habilidades práticas:** Desenvolvimento em C, Java, scripts de automação, versionamento com Git/GitHub e ambiente Linux. 
 - 🎓 **Formação:** 
   - Análise e Desenvolvimento de Sistemas (FATEC Ipiranga)
@@ -53,22 +53,12 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga,
 
 ## 🚧 Projetos em Andamento
 
-### 📦 Projeto Inkshelf
-> Sistema local para gerenciamento e organização de acervos pessoais de quadrinhos e mangás
-
-- **Status atual:** 🔄 Modelagem do banco de dados e estrutura base da API concluídas.
-- **Tecnologias:** Java, Spring Boot, SQL / SQLite, Git.
-- **O que estou implementando agora:**
-  - [x] Modelagem das entidades e relacionamentos no banco de dados
-  - [x] Configuração da persistência de dados
-  - [ ] Implementação dos endpoints de CRUD de mídias
-  - [ ] Integração com API externa para busca de metadados
 
 ---
 
 ## 📰 Últimas do Blog
 
-
+- [Como diminuir o uso de IA?](https://tvrsdigital54.bearblog.dev/como-diminuir-o-uso-de-ia/)
 
 
 <!-- 
