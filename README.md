@@ -1,20 +1,18 @@
-# 🚀 Olá Mundo! 
+# 🚀 Hello, World!
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Ipiranga, com formação prévia em **Ciências da Natureza pela USP**. Sou movido pela curiosidade pela tecnologia e a vontade de aprender cada vez mais.  
+I am a software development student interested in building web and mobile applications, bringing a solid background in education and natural sciences to technology. I enjoy turning analytical thinking and clear communication into practical, user-centered software.
 
-📫 **Contato:** tvrs.digital54@gmail.com  
-💼 **LinkedIn:** [Tavares](https://linkedin.com/in/tvrsdigital54)
+📫 Contact: tvrs.digital54@gmail.com
+💼 LinkedIn: Tavares
 
----
+### 🧑🏼‍💻 About Me
 
-## 🧑🏼‍💻 Sobre Mim
-
-- 🌱 **Foco atual de estudos:** Python, C#/.NET, React, Typescript, Estruturas de Dados avançadas e Modelagem SQL.
-- 🛠️ **Habilidades práticas:** Desenvolvimento em C, Java, scripts de automação, versionamento com Git/GitHub e ambiente Linux. 
-- 🎓 **Formação:** 
-  - Análise e Desenvolvimento de Sistemas (FATEC Ipiranga)
-  - Licenciatura em Ciências da Natureza (USP) - *Experiência prévia como monitor de Cálculo e Estatística.*
-- 🎯 **Objetivo:** Oportunidades em desenvolvimento de software (Estágio / Trainee).
+🌱 Currently learning: C#/.NET, React, TypeScript, SQL modeling, and Python.
+🛠️ Hands-on skills: C and Java development, automation scripts, version control with Git/GitHub, and Linux environments.
+🎓 Education:
+B.Tech. in Systems Analysis and Development — FATEC Ipiranga *(Expected graduation: July 2028)*
+Licentiate Degree in Natural Sciences — University of São Paulo (USP) *(Former Teaching Assistant for Calculus and Statistics)*
+🎯 Goal: Software development opportunities (Internship / Trainee).
 
 ---
 
