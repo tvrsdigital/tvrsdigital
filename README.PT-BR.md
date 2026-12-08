@@ -1,4 +1,5 @@
 # 🚀 Olá, mundo!
+[English](README.md)
 
 Sou estudante de desenvolvimento de software com interesse na criação de aplicações web e mobile, trazendo uma base sólida em educação e ciências da natureza para a tecnologia. Gosto de transformar raciocínio analítico e comunicação clara em software prático e centrado no usuário.
 
