@@ -37,7 +37,7 @@ I am a software development student interested in building web and mobile applic
 
 - **Oracle Java Foundations: Training and Assessment** — *Oracle University / 10h 23m*
 - **Data Science and Artificial Intelligence Fundamentals** *(Fundamentos de Data Science e Inteligência Artificial)* — *Data Science Academy / 24h*
-- **Become an OCI Foundations Associate** — *Oracle University*
+- **Become an OCI Foundations Associate** — *Oracle University / 12h 55m*
 
 ---
 
